@@ -31,5 +31,8 @@ reviews:
           - Explain TypeScript errors with minimal type-signature guidance (avoid full inline patches)
           - Hook issues: explain deps/memoization need
           - NEVER write FULL code fixes inline
+    - path: '**/*.{md,json,mjs}'
+      instructions: |
+        coderabbit-ignore
 chat:
   auto_reply: true
