@@ -23,6 +23,7 @@ reviews:
     enabled: false
     drafts: false
     ignore_title_keywords: ['coderabbit-ignore']
+  path_filters: ['!**/*.{md,json,mjs}', '!**/node_modules/**', '!**/dist/**', '!**/build/**', '!**/coverage/**', '!**/public/**', 'src/**/*.{ts,tsx}']
   path_instructions:
     - path: '**/*.{ts,tsx}'
       instructions: |
@@ -31,8 +32,5 @@ reviews:
           - Explain TypeScript errors with minimal type-signature guidance (avoid full inline patches)
           - Hook issues: explain deps/memoization need
           - NEVER write FULL code fixes inline
-    - path: '**/*.{md,json,mjs}'
-      instructions: |
-        coderabbit-ignore
 chat:
   auto_reply: true
